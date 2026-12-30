@@ -1,0 +1,108 @@
+@font-face{font-family:Lexend;src:url(fonts/lexend-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Lexend;src:url(fonts/lexend-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:light;--encre:#2b1a40;--doux:#6a5c7c;--trait:#d9d2e3;--ok:#0f7a5a;--okfond:#d8f5e8;--c:#ffc94d}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0}
+body{background:#fff;color:var(--encre);font:21px/1.4 Lexend,Verdana,sans-serif;-webkit-tap-highlight-color:transparent;overflow-x:clip}
+main{min-height:100%;display:flex;flex-direction:column}
+h1,h2,p{margin:0}
+h1{font-size:clamp(28px,4.6vw,42px);line-height:1.15;text-wrap:balance}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:4px solid #3b6fe0;outline-offset:3px}
+img{display:block;max-width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.gros{background:var(--encre);color:#fff;border:0;border-radius:20px;padding:18px 44px;min-height:72px;font-size:26px;font-weight:700}
+.gros:hover{background:#432a63}
+.clair{background:#fff;border:2px solid var(--encre);border-radius:18px;padding:12px 26px;min-height:60px;font-weight:700}
+.clair:hover{background:#f4effa}
+.lien{background:none;border:0;padding:10px 14px;min-height:48px;font-size:18px;text-decoration:underline;text-underline-offset:4px}
+
+/* accueil */
+.accueil{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(36px,9vh,110px) 20px 12px;background:#ffd3a6;overflow:hidden;isolation:isolate}
+.accueil>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.accueil h1{font-size:clamp(42px,8vw,76px);line-height:1.05;overflow-wrap:anywhere}
+.accueil p{font-size:clamp(22px,3vw,28px);margin-top:12px}
+.accueil .gros{margin-top:32px;font-size:clamp(26px,3.4vw,32px);padding:20px 56px}
+.accueil .lien{margin-top:auto;color:#fff}
+.accueil .clair{margin-top:28px}
+.accueil form{display:grid;gap:18px;width:min(420px,100%);margin-top:28px}
+.accueil form .gros{margin:0}
+.accueil input{width:100%;height:76px;border:3px solid var(--encre);border-radius:20px;background:#fff;text-align:center;font-size:32px}
+
+/* présentation d'une activité */
+.intro{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center;padding:24px 20px;background:var(--c)}
+.intro img{width:min(38vh,260px);height:auto}
+.intro h1{font-size:clamp(36px,6vw,58px)}
+.intro p{font-size:clamp(22px,3vw,28px);max-width:24em}
+
+/* exercice */
+.barre{display:flex;align-items:center;gap:16px;padding:8px 16px;background:var(--c)}
+.pas{flex:1;display:flex;gap:8px;max-width:520px;margin:auto}
+.pas i{flex:1;height:12px;border-radius:6px;background:#fff9}
+.pas i.fait{background:var(--encre)}
+.consigne{display:flex;align-items:center;justify-content:center;gap:16px;text-align:center;padding:clamp(12px,2.6vh,28px) 16px 0}
+.scene{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,2.6vh,28px);padding:16px;width:100%;max-width:980px;margin:auto}
+.photo{width:min(34vh,300px);height:auto}
+.pied{min-height:104px;padding:10px 16px 18px;display:flex;align-items:center;justify-content:center;gap:14px 28px;flex-wrap:wrap;text-align:center}
+.pied p{font-size:26px;font-weight:700}
+.pied p.oui{color:var(--ok)}
+
+.choix{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;width:100%}
+.choix button{background:#fff;border:3px solid var(--trait);border-radius:20px;padding:14px 26px;min-height:80px;font-size:clamp(24px,3.2vw,30px);font-weight:700}
+.choix.mots button{flex:1 1 220px;max-width:300px}
+.choix button:hover{border-color:var(--encre)}
+.choix.images{display:grid;grid-template-columns:repeat(2,minmax(0,min(200px,var(--h,(100vh - 310px)/2))))}
+.choix.images button{padding:16px;aspect-ratio:1;display:grid;place-items:center}
+.choix.images img{width:100%;max-width:150px}
+.phrase+.choix.images{--h:(100vh - 410px)/2}
+.choix button:disabled{cursor:default}
+.choix .juste,.tuile.juste,.carte.juste{border-color:var(--ok)!important;background:var(--okfond)!important;box-shadow:0 0 0 3px var(--ok)}
+.choix .non,.tuile.non{opacity:.28;border-style:dashed}
+.phrase{font-size:clamp(28px,4.4vw,40px);line-height:1.35;text-align:center;max-width:22em}
+.phrase b{border-bottom:4px solid var(--encre);padding:0 .3em}
+.motgrand{font-size:clamp(38px,7vw,64px);font-weight:700;line-height:1.1;text-align:center;overflow-wrap:anywhere}
+.indice{font-size:26px;text-align:center;max-width:26em}
+.rang{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+
+.lettres{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.lettres span,.lettres button{width:clamp(38px,10vw,68px);height:clamp(56px,12vw,76px);border-radius:14px;display:grid;place-items:center;font-size:34px;font-weight:700;padding:0;background:#fff}
+.lettres span{border:0;border-bottom:4px solid var(--encre);border-radius:0}
+.lettres button{border:3px solid var(--encre)}
+.lettres button:disabled{visibility:hidden}
+.lettres button.aide{background:var(--okfond);border-color:var(--ok)}
+
+.grille{display:grid;gap:12px;grid-template-columns:repeat(var(--n),minmax(0,1fr));width:min(100%,calc(var(--n)*132px),calc((100vh - 290px)*var(--n)/var(--r)))}
+.tuile,.carte{aspect-ratio:1;border:3px solid var(--trait);border-radius:18px;background:#fff;padding:10%;display:grid;place-items:center}
+.tuile:hover{border-color:var(--encre)}
+.tuile img,.carte img{width:100%}
+.carte.dos{background:var(--c);border-color:var(--encre)}
+.carte.dos img{visibility:hidden}
+.compte{display:grid;gap:8px;grid-template-columns:repeat(5,minmax(0,min(92px,12vh)));justify-content:center;width:100%}
+.liste{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+.liste div{width:150px;text-align:center;font-weight:700}
+.liste img{width:120px;margin:auto}
+.ordre{display:grid;gap:12px;width:min(100%,560px)}
+.ordre button{display:flex;align-items:center;gap:16px;text-align:left;background:#fff;border:3px solid var(--trait);border-radius:18px;min-height:72px;padding:8px 18px;font-size:25px;font-weight:700}
+.ordre i{flex:none;width:44px;height:44px;border-radius:50%;border:3px solid var(--trait);display:grid;place-items:center;font-style:normal}
+.ordre .juste{border-color:var(--ok);background:var(--okfond)}.ordre .juste i{background:var(--ok);border-color:var(--ok);color:#fff}
+.ordre .aide{border-color:var(--ok);box-shadow:0 0 0 3px var(--ok)}
+.horloge{width:min(38vh,300px)}
+.bouge{animation:b .3s}
+@keyframes b{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+
+/* espace famille */
+.famille{width:min(100%,860px);margin:auto;padding:24px 18px 60px;display:grid;gap:30px;font-size:18px}
+.famille h2{font-size:24px;margin-bottom:10px}
+.famille table{width:100%;border-collapse:collapse}
+.famille th,.famille td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--trait);vertical-align:top}
+.famille td.n,.famille th.n{text-align:right;font-variant-numeric:tabular-nums}
+.famille .gris{color:var(--doux)}
+.famille .clair{min-height:52px;font-size:18px;padding:8px 20px}
+.famille ol{display:grid;gap:14px;padding-left:1.4em;margin:0;font-size:20px}
+.famille label{display:flex;align-items:center;gap:12px;min-height:48px}
+.famille input[type=checkbox]{width:26px;height:26px;accent-color:var(--encre)}
+.famille input[type=text]{height:52px;border:2px solid var(--encre);border-radius:12px;padding:0 14px;width:min(280px,100%)}
+@media(max-width:560px){.horloge{width:min(25vh,220px)}.phrase+.choix.images{--h:(100vh - 390px)/2}.barre{padding:2px 12px}.scene{padding:10px 14px;gap:12px}.phrase{font-size:26px}.choix{gap:10px}.choix.images{gap:12px;--h:(100vh - 340px)/2}.choix.images button{padding:10px}.choix button{padding:8px 16px}.pied{padding:6px 14px 12px;gap:8px 20px}.pied p{font-size:22px}.pied .gros{min-height:60px;padding:10px 36px}.ordre{gap:9px}.ordre button{min-height:64px;font-size:22px}.pied{min-height:92px}.famille table{font-size:16px}.famille th,.famille td{padding:8px 4px}.choix.mots button{flex-basis:100%;max-width:none;min-height:60px}.photo{width:min(26vh,240px)}.grille{gap:8px}.liste div{width:120px}.liste img{width:90px}}
+@media(max-height:620px){.photo,.horloge{width:24vh}.accueil{padding-top:24px}.pied{min-height:80px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
